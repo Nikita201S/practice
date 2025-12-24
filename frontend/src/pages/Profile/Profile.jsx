@@ -1,8 +1,29 @@
+import './Profile.css';
+import avatar from '../../assets/images/avatar.png';
+
 const Profile = () => {
   return (
     <div className="profile">
-      <h1>Личный кабинет</h1>
-      <p>Информация профиля...</p>
+
+      <div className='mainprof'>
+
+        <div className='headprof'></div>
+        <div className='blockprof'>
+          <img className="ava" src={avatar} alt="avatar" />
+          <form action="">
+            <textarea type="text" className='inpprof' placeholder='Информация о себе..'/>
+
+            <button className='btnprof'>Изменить</button>
+
+          </form>
+
+        </div>
+
+
+
+      </div>
+
+
     </div>
   );
 };

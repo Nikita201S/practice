@@ -1,0 +1,20 @@
+.abblock {
+    margin: 0 auto 200px auto;
+    border-radius: 12px;
+    width: 1323px;
+    height: 836px;
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.5);
+}
+
+.abtxt {
+    width: 922px;
+    font-size: 24px;
+    margin: 0 auto;
+    padding-top: 47px;
+    line-height: 1.8;
+    
+}
+
+.abtxt>ul>li {
+    margin-left: 2%;
+}

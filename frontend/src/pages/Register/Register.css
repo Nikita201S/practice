@@ -1,0 +1,103 @@
+.head-reg {
+    font-size: 64px;
+    margin: 62px 0 92px 127px;
+}
+
+.fgr {
+    display: flex;
+    font-size: 32px;
+    font-weight: 200;
+    border: 1px solid black;
+    width: 606px;
+    height: 78px;
+    border-radius: 21px;
+}
+
+.sogl {
+    width: 600px;
+}
+
+.regform {
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 47px 0 0 0;
+    display: flex;
+    width: 1547px;
+    height: 815px;
+    margin: 0 auto;
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.5);
+    border-radius: 12px;
+}
+
+.red {
+    color: red;
+}
+
+.fgr>label {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    margin: auto 0 auto 23px;
+}
+
+
+
+.radio-group>label {
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+
+.radio-group {
+    display: flex;
+    gap: 5%;
+    font-size: 18px;
+    margin: auto 0;
+    margin: auto 0 auto 2%;
+}
+
+.gr1 {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.gr2 {
+    margin-left: 117px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.fgr>input {
+    padding-left: 2%;
+    width: 100%;
+    font-size: 17px;
+}
+
+.sogl>label {
+    gap: 15px;
+    display: flex;
+}
+
+.sogl>label>input {
+    width: 20px;
+    height: 20px;
+    accent-color: #58774A;
+}
+
+.error-message {
+    font-size: 16px;
+}
+
+.reg-btn {
+    width: 430px;
+    height: 77px;
+    border-radius: 14px;
+    background-color: var(--color-secondary);
+    font-size: 28px;
+}
+
+.doclink {
+    color: var(--color-primary);
+}

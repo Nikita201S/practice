@@ -1,0 +1,19 @@
+.modal {
+    margin: 100px auto 200px auto;
+    width: 500px;
+    display: flex;
+
+}
+
+.modalhead {
+    justify-content: space-around;
+    display: flex;
+}
+
+.close {
+    font-size: 28px;
+}
+
+.modbody {
+    white-space: pre-line;
+}

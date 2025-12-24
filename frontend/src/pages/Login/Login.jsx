@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { yupResolver } from '@hookform/resolvers/yup';
 import * as yup from 'yup';
@@ -54,15 +54,15 @@ const Login = () => {
   };
 
   return (
-    <div className="login-container">
-      <h1>Вход</h1>
+    <div className="">
+      <h1 className='head-reg'>Вход</h1>
       
       {validationErrors.length > 0 && (
         <ValidationErrors errors={validationErrors} />
       )}
       
-      <form onSubmit={handleSubmit(onSubmit)} className="login-form">
-        <div className="form-group">
+      <form onSubmit={handleSubmit(onSubmit)} className="logform">
+        <div className="fgr">
           <label htmlFor="username">Логин</label>
           <input
             id="username"
@@ -74,7 +74,7 @@ const Login = () => {
           {errors.username && <span className="error-message">{errors.username.message}</span>}
         </div>
 
-        <div className="form-group">
+        <div className="fgr">
           <label htmlFor="password">Пароль</label>
           <input
             id="password"
@@ -86,13 +86,12 @@ const Login = () => {
           {errors.password && <span className="error-message">{errors.password.message}</span>}
         </div>
 
-        <button type="submit" disabled={isSubmitting} className="submit-btn">
+        <button type="submit" disabled={isSubmitting} className="reg-btn">
           {isSubmitting ? 'Вход...' : 'Войти'}
         </button>
 
-        <div className="login-links">
-          <Link to="/register">Нет аккаунта? Зарегистрироваться</Link>
-          <Link to="/forgot-password">Забыли пароль?</Link>
+        <div className='ac'>
+          Нет аккаунта?<Link to="/register"> <span className="doclink">Зарегистрироваться</span> </Link>
         </div>
       </form>
     </div>

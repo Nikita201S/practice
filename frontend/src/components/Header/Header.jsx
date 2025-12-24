@@ -1,26 +1,15 @@
-import { Link, useNavigate } from 'react-router-dom';
-import { useAuth } from '../../context/AuthContext';
+import { Link} from 'react-router-dom';
 import './Header.css';
 import logo from '../../assets/icons/logo.png';
 
 const Header = () => {
-
-  const { isAuthenticated, user, logout } = useAuth();
-  const navigate = useNavigate();
-
-  const handleLogout = () => {
-    logout();
-    navigate('/login');
-  };
-
-
 
 
   return (
     <header className="header">
       <div className="head_gr">
         <Link to="/">
-          <img className="logo" src={logo} alt="лого" />
+          <img className="logo" src={logo} alt="логотип" />
         </Link>
 
 
@@ -46,11 +35,11 @@ const Header = () => {
         </nav>
         <div className='head_buts'>
           <div>
-            <a className='btn_vh' href="">вход</a>
+            <Link to="/login" className='btn_vh'>Вход</Link>
           </div>
 
           <div>
-            <a className='btn_reg' href="">регистрация</a>
+            <Link to="/register" className='btn_reg'>Регистрация</Link>
           </div>
         </div>
       </div>

@@ -4,19 +4,14 @@ const DocumentModal = ({ isOpen, title, content, onClose }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="modal-overlay" onClick={onClose}>
-      <div className="modal-content" onClick={e => e.stopPropagation()}>
-        <div className="modal-header">
+    <div className="modal" onClick={onClose}>
+      <div className="" onClick={e => e.stopPropagation()}>
+        <div className="modalhead">
           <h2>{title}</h2>
-          <button className="modal-close" onClick={onClose}>×</button>
+          <button className="close" onClick={onClose}>×</button>
         </div>
-        <div className="modal-body">
-          <div className="document-content">
-            {content}
-          </div>
-        </div>
-        <div className="modal-footer">
-          <button className="btn-close" onClick={onClose}>Закрыть</button>
+        <div className="modbody">
+          <p>{content}</p>
         </div>
       </div>
     </div>

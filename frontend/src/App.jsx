@@ -7,27 +7,15 @@ import News from './pages/News/News';
 import Login from './pages/Login/Login';
 import Register from './pages/Register/Register';
 import Profile from './pages/Profile/Profile';
+import Card from './pages/Card/Card';
 import './App.css';
 
-const ProtectedRoute = ({ children }) => {
-  const { isAuthenticated, loading } = useAuth();
-  
-  if (loading) {
-    return <div className="loading">Загрузка...</div>;
-  }
-  
-  if (!isAuthenticated) {
-    return <Navigate to="/login" />;
-  }
-  
-  return children;
-};
 
 function App() {
   return (
     <div className="App">
       <Header />
-      <main className="main-content">
+      <main className="">
         <Routes>
 
           <Route path="/" element={<Home />} />
@@ -35,12 +23,8 @@ function App() {
           <Route path="/news" element={<News />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
-          
-          <Route path="/profile" element={
-            <ProtectedRoute>
-              <Profile />
-            </ProtectedRoute>
-          } />
+          <Route path="/profile" element={<Profile />} />
+          <Route path="/Card" element={<Card />} />
           
         </Routes>
       </main>
