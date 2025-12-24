@@ -27,6 +27,8 @@
 }
 
 .btn_vh {
+  font-size: 24px;
+  color: white;
   border: 3px solid #FFFF;
   width: 181px;
   height: 67px;
