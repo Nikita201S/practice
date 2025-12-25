@@ -1,0 +1,16 @@
+.logform {
+    margin: 0 auto;
+    border-radius: 12px;
+    display: flex;
+    width: 813px;
+    height: 557px;
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.5);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8%;
+}
+
+.ac {
+    font-size: 24px;
+}

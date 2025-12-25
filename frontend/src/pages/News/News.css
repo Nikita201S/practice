@@ -1,0 +1,54 @@
+.newsblock {
+    margin: 65px auto 0 auto;
+    width: 968px;
+    background-color: var(--color-trinity);
+    color: white;
+    padding-bottom: 20px;
+}
+
+.zagblock {
+    font-size: 26px;
+    padding: 25px;
+}
+
+.txtblock {
+    font-size: 24px;
+    padding: 10px 30px 0 30px;
+}
+
+.newsdate {
+    display: flex;
+    font-size: 20px;
+    margin-right: 35px;
+}
+
+.mainimg {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.bottompanel {
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+}
+
+.blockstars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+
+.newsbtn {
+    display: flex;
+    color: black;
+    width: 263px;
+    height: 77px;
+    border-radius: 14px;
+    background-color: var(--color-secondary);
+    font-size: 24px;
+    border: 2px solid #80AD6B;
+    justify-content: center;
+    align-items: center;
+}

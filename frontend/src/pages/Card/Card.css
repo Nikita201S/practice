@@ -1,0 +1,82 @@
+
+.cardblock {
+    margin: 65px auto 0 auto;
+    width: 1280px;
+    background-color: var(--color-trinity);
+    color: white;
+    padding-bottom: 130px;
+}
+
+
+.carddate {
+    align-items: center;
+    display: flex;
+    font-size: 20px;
+    margin-right: 35px;
+}
+
+
+.toppanel {
+    display: flex
+;
+    justify-content: space-between;
+}
+
+.cardtxtblock {
+        font-size: 20px;
+    padding: 27px 60px 44px 60px;
+}
+
+.combtn {
+        display: flex;
+    color: black;
+    width: 236px;
+    height: 61px;
+    border-radius: 14px;
+    background-color: var(--color-secondary);
+    font-size: 24px;
+    border: 2px solid #80AD6B;
+    justify-content: center;
+    align-items: center;
+}
+
+.comblockstars {
+    display: flex;
+    align-items: center;
+    gap: 3%;
+    justify-content: center;
+}
+
+.headkom {
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 55px;
+}
+
+.inpcom {
+    padding-left: 10px;
+    font-size: 20px;
+    color: white;
+    width: 654px;
+    height: 61px;
+    border: 3px solid white;
+    border-radius: 10px;
+}
+
+.inpcom::placeholder {
+    color: white;
+    font-size: 20px;
+    padding-left: 10px;
+}
+.formcom {
+    display: flex;
+    gap: 87px;
+    justify-content: center;
+}
+
+.elcom {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
