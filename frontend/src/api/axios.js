@@ -1,7 +1,6 @@
 import axios from 'axios';
 
-
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:8000/api';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000/api';
 
 const instance = axios.create({
   baseURL: API_URL,
@@ -9,7 +8,6 @@ const instance = axios.create({
     'Content-Type': 'application/json',
   },
 });
-
 
 instance.interceptors.request.use(
   (config) => {
@@ -22,13 +20,11 @@ instance.interceptors.request.use(
   (error) => Promise.reject(error)
 );
 
-
 instance.interceptors.response.use(
   (response) => response,
   async (error) => {
     const originalRequest = error.config;
     
-
     if (error.response?.status === 401 && !originalRequest._retry) {
       originalRequest._retry = true;
       
@@ -45,16 +41,13 @@ instance.interceptors.response.use(
         const newToken = response.data.access;
         localStorage.setItem('access_token', newToken);
         
-
         originalRequest.headers.Authorization = `Bearer ${newToken}`;
-        
-
         return instance(originalRequest);
         
       } catch (refreshError) {
-
         localStorage.removeItem('access_token');
         localStorage.removeItem('refresh_token');
+        localStorage.removeItem('user');
         window.location.href = '/login';
         return Promise.reject(refreshError);
       }
@@ -63,5 +56,6 @@ instance.interceptors.response.use(
     return Promise.reject(error);
   }
 );
+
 
 export default instance;

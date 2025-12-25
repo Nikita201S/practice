@@ -15,7 +15,7 @@
 .blockprof {
     display: flex;
     margin: 36px 0 0 102px;
-    
+
 }
 
 .btnprof {
@@ -56,6 +56,12 @@
     height: 248px;
 }
 
-.square {
-    width: ;
+.square1 {
+    float: right;
+    padding: 10px;
+}
+
+.square2 {
+    padding-left: 5px;
+    position: absolute;
 }
